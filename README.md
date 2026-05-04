@@ -52,7 +52,7 @@ React와 순수 CSS만을 사용하여 제작한 커스텀 달력 및 일정 관
 
 ```bash
 # 1. 저장소 클론 (Clone the repository)
-git clone [https://github.com/](https://github.com/)[nninseo]/[my-app09].git
+git clone [https://github.com/](https://github.com/)[nninseoo]/[my-app09].git
 
 # 2. 프로젝트 폴더로 이동 (Navigate to directory)
 cd [my-app09]
